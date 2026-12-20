@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plan a visit to Shirdi with a simple itinerary and local travel estimates.">
+  <title>Shirdi Tourism Planner</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar"><a class="brand" href="#">Shirdi Tourism Planner</a><button id="themeButton" class="theme-button" type="button" aria-label="Toggle dark theme">☾</button></header>
+  <main class="container">
+    <section class="hero"><p class="eyebrow">WELCOME TO SHIRDI</p><h1>Plan a peaceful trip.</h1><p>Build a simple travel plan around your budget and number of days.</p></section>
+    <section class="panel" id="authPanel">
+      <div class="tabs"><button type="button" class="tab active" id="loginTab">Login</button><button type="button" class="tab" id="signupTab">Create account</button></div>
+      <form id="authForm">
+        <label for="username">Username</label><input id="username" autocomplete="username" minlength="3" required placeholder="Enter username">
+        <label for="password">Password</label><input id="password" type="password" autocomplete="current-password" minlength="4" required placeholder="At least 4 characters">
+        <button class="primary" id="authSubmit" type="submit">Login</button>
+        <p class="note" id="authMessage" role="status">Demo account details are stored only in this browser on this device.</p>
+      </form>
+    </section>
+    <section class="panel hidden" id="plannerPanel">
+      <div class="section-heading"><div><p class="eyebrow">TRIP BUILDER</p><h2>Plan your Shirdi visit</h2></div><button type="button" class="text-button" id="logoutButton">Log out</button></div>
+      <form id="plannerForm" class="planner-form">
+        <div class="field"><label for="origin">Starting city</label><input id="origin" required placeholder="e.g. Pune"></div>
+        <div class="field"><label for="budget">Total budget (₹)</label><input id="budget" type="number" min="1" step="1" required placeholder="e.g. 5000"></div>
+        <div class="field"><label for="days">Number of days</label><input id="days" type="number" min="1" max="14" step="1" required placeholder="1–14"></div>
+        <button class="primary full" type="submit">Generate my itinerary</button>
+      </form>
+    </section>
+    <section class="panel hidden" id="resultPanel" aria-live="polite">
+      <div class="section-heading"><div><p class="eyebrow">YOUR PLAN</p><h2>Shirdi itinerary</h2></div><button type="button" class="text-button" id="editButton">Edit details</button></div>
+      <p id="summary" class="summary"></p><div id="itinerary" class="itinerary"></div>
+      <div class="info-grid"><article class="info-card"><h3>Current weather</h3><p id="weather">Weather information loads when internet is available.</p></article><article class="info-card"><h3>Explore Shirdi</h3><p>Use the map to view Shirdi and nearby roads.</p><a href="https://www.google.com/maps/search/?api=1&query=Shirdi+Sai+Baba+Temple" target="_blank" rel="noopener">Open map ↗</a></article></div>
+      <button type="button" class="primary full" id="newPlanButton">Create another plan</button>
+    </section>
+    <p class="disclaimer">This planner provides indicative suggestions, not live bookings or guaranteed travel prices. Confirm temple timings, transport, accommodation and costs before travelling.</p>
+  </main>
+  <footer>Shirdi Tourism Planner · Student project</footer>
+  <script src="js/script.js" defer></script>
+</body></html>
